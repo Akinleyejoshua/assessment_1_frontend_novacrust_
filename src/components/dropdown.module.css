@@ -1,0 +1,56 @@
+.optionsContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    border: 1px solid #ccc;
+    border-radius: 46px;
+    padding: 1rem;
+    position: relative;
+}
+
+.optionsContainerBody{
+    position: absolute;
+    right: 0;
+    top: 3.8rem;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    border: 1px solid #ccc;
+    border-radius: 16px;
+    padding: 1rem;
+    background-color: var(--background);
+    z-index: 1000;
+}
+
+.option {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    cursor: pointer;
+    padding: .4rem;
+    border-radius: 16px;
+    transition: all 0.3s ease-in-out;
+}
+
+.option:hover {
+    background-color: #ccc;
+}
+
+.option img{
+    min-height: 2rem;
+    min-width: 2rem;
+}
+
+.optionsContainerHeader{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    cursor: pointer;
+    padding: 1rem;
+}
+
+@media screen and (max-width: 640px) {
+    .optionsContainer{
+        padding: .4rem;
+    }
+}

@@ -1,0 +1,1 @@
+export const Space = ({value}:any) => <div style={{padding: value}}></div>

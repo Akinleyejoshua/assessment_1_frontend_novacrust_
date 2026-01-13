@@ -1,0 +1,125 @@
+.container {
+    display: flex;
+    gap: 10px;
+    justify-content: flex-start;
+    flex-direction: column;
+    border: 1px solid #ccc;
+    border-radius: 26px;
+    padding: 1rem;
+}
+
+.valueContainer {
+    display: flex;
+    gap: 10px;
+    justify-content: space-between;
+}
+
+.title {
+    font-size: 16px;
+    color: #666;
+    text-align: start;
+}
+
+.value {
+    font-size: 24px;
+    color: #333;
+    margin: auto 0;
+    font-weight: 600;
+}
+
+.dropdown {
+    display: flex;
+    gap: 5px;
+    padding: 5px;
+    cursor: pointer;
+    border: 1px solid #ccc;
+    border-radius: 26px;
+    background-color: #E0E0E0;
+    padding: .4rem 1rem;
+    position: relative;
+    overflow: visible;
+  
+}
+
+.dropdown *{
+    display: flex;
+  justify-content: center;
+    place-items: center;
+}
+
+.optionsContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    position: absolute;
+    background-color: #fff;
+    border: 1px solid #ccc;
+    border-radius: 26px;
+    padding: 1rem;
+    right: 0;
+    top: 2rem;
+    z-index: 1000;
+    width: 20rem;
+}
+
+.search {
+    display: flex;
+    gap: 10px;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid #ccc;
+    border-radius: 26px;
+    padding: .4rem 1rem;
+    width: 100%;
+    justify-content: center;
+    place-items: center;
+}
+
+
+.search input{
+    border: none;
+    padding: .4rem;
+}
+
+.options {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.option {
+    display: flex;
+    gap: 10px;
+    justify-content: flex-start;
+    align-items: center;
+    padding: 1rem;
+    width: 100%;
+}
+
+.option:hover {
+    background-color: #E0E0E0;
+    border-radius: 26px;
+}
+
+@media screen and (max-width: 640px) {
+    .search{
+        padding: .4rem 1rem;
+        width: 100%;
+        justify-content: center;
+        place-items: center;
+    }
+
+    .search input{
+        padding: .4rem;
+    }
+
+    .optionsContainer{
+        width: 20rem;
+    }
+
+    .container{
+        padding: .8rem;
+        border-radius: 20px;
+        width: 100%;
+    }
+}

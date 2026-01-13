@@ -1,0 +1,51 @@
+.tab {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1rem;
+}
+
+.nav {
+    display: flex;
+    gap: 1rem;
+    justify-content: space-between;
+    background-color: var(--tab-link-bg);
+    width: max-content;
+    place-self: center;
+    border-radius: 26px;
+}
+
+.tabLinks {
+    padding: 1rem;
+    border: none;
+    cursor: pointer;
+    color: black;
+    border-radius: 26px;
+    width: 10rem;
+}
+
+.tabLinks.active{
+    background-color: var(--button-bg);
+    color: var(--button-color);
+}
+
+
+@media screen and (max-width: 640px) {
+    .tabLinks{
+        width: 100%;
+        padding: .4em;
+    }
+
+    .nav{
+        overflow: auto;
+        padding: .4em;
+        width: 20rem;
+    }
+    
+
+    .tab{
+        padding: .0rem;
+    }
+
+
+}
